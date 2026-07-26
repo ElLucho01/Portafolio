@@ -1,0 +1,210 @@
+.about {
+    background: #181818;
+    padding: 120px 0;
+}
+
+.section-title {
+    color: #ffffff;
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.about-text {
+    color: #c2c2c2;
+    line-height: 1.9;
+    font-size: 1.05rem;
+    margin-bottom: 20px;
+}
+
+.profile-card {
+
+    background: #222222;
+
+    border: 1px solid #333333;
+
+    border-radius: 20px;
+
+    padding: 35px;
+
+    text-align: center;
+
+    transition: 0.3s;
+
+    height: 100%;
+}
+
+.profile-card:hover {
+
+    transform: translateY(-8px);
+
+    border-color: #4f8cff;
+}
+
+.profile-image {
+
+    width: 170px;
+    height: 170px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border: 5px solid #333333;
+
+    margin-bottom: 20px;
+}
+
+.profile-name {
+
+    color: white;
+
+    font-size: 1.8rem;
+
+    font-weight: 700;
+}
+
+.profile-role {
+
+    color: #bdbdbd;
+
+    margin-top: 10px;
+}
+
+.profile-card hr {
+
+    border-color: #333;
+
+    margin: 25px 0;
+}
+
+.profile-info {
+
+    text-align: left;
+}
+
+.profile-info p {
+
+    color: #d5d5d5;
+
+    margin-bottom: 15px;
+
+    display: flex;
+
+    align-items: center;
+}
+
+.profile-info svg {
+
+    color: #4f8cff;
+
+    margin-right: 12px;
+}
+
+.tech-stack {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    margin-top: 30px;
+}
+
+.tech-stack span {
+
+    background: #2f2f2f;
+
+    color: white;
+
+    padding: 8px 16px;
+
+    border-radius: 30px;
+
+    font-size: .9rem;
+
+    transition: .3s;
+}
+
+.tech-stack span:hover {
+
+    background: #4f8cff;
+}
+
+.about-card {
+
+    background: #222222;
+
+    border: 1px solid #333333;
+
+    border-radius: 18px;
+
+    padding: 30px 25px;
+
+    text-align: center;
+
+    height: 100%;
+
+    transition: .3s;
+}
+
+.about-card:hover {
+
+    transform: translateY(-8px);
+
+    border-color: #4f8cff;
+}
+
+.about-icon {
+
+    font-size: 3rem;
+
+    color: #4f8cff;
+
+    margin-bottom: 20px;
+}
+
+.about-card h3 {
+
+    color: white;
+
+    font-size: 1.35rem;
+
+    margin-bottom: 15px;
+}
+
+.about-card p {
+
+    color: #bdbdbd;
+
+    line-height: 1.7;
+
+    margin: 0;
+}
+
+@media(max-width:992px) {
+
+    .about {
+
+        text-align: center;
+    }
+
+    .profile-card {
+
+        margin-bottom: 50px;
+    }
+
+    .profile-info {
+
+        text-align: center;
+    }
+
+    .profile-info p {
+
+        justify-content: center;
+    }
+
+}

@@ -6,7 +6,7 @@ function Navbar() {
             <div className="container">
 
                 <a className="navbar-brand fw-bold fs-3" href="#">
-                    Luis San Martín
+                    <span className="logo">LSM</span>
                 </a>
 
                 <button
@@ -28,7 +28,7 @@ function Navbar() {
                         </li>
 
                         <li className="nav-item">
-                            <a className="nav-link" href="#about">
+                            <a className="nav-link" href="#sobre-mi">
                                 Sobre mí
                             </a>
                         </li>
